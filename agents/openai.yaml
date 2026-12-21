@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 短片导演"
+  short_description: "原创短片策划与试拍，接手续剪、诊断剧情转折、打斗节奏与配乐卡点"
+  default_prompt: "用 $ai-short-film-director 接手这部短片，核对已选版本，找出转折最先断开的地方，给出保留前段的修改方案。"
